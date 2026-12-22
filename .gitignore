@@ -1,0 +1,34 @@
+## Visual Studio / MSBuild build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Visual Studio local state
+.vs/
+
+## NuGet restored packages (restored from packages.config, not committed)
+packages/
+*.nupkg
+
+## Runtime artifacts created next to the exe on first run
+*.db
+team.aliases
+*.db-journal
+*.db-shm
+*.db-wal
+overdue-loans-*.csv
+overdue-contacts-*.csv
+~$*.pptx
+deliverables/
+
+## Misc
+*.cache
+*.log
+*.tmp
+Thumbs.db
+desktop.ini

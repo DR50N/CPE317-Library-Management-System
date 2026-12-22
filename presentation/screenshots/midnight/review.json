@@ -1,0 +1,98 @@
+{
+  "contract": "A desktop library for staff. Show the current work first. Use the illustrated reading desk for the lending actions, an amber primary action and a shared baseline for the list and editor. Never show real people in evidence.",
+  "targetViewports": [
+    "1000x560",
+    "1000x640",
+    "1136x759",
+    "1366x768",
+    "710x473",
+    "786x491",
+    "960x660"
+  ],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "Keyboard Enter opened the books, members and overdue screens from the dashboard. The default text on the dark background measures 16.7:1. The amber button text measures 10.2:1. Windows high-contrast mode, screen readers and the classroom projector still require manual checks."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "The five resizable WinForms windows were rendered at minimum, initial and 1366x768 sizes. The fixed setup and sign-in dialogs were checked at their design size."
+  },
+  "contentStates": {
+    "loading": {
+      "status": "pass",
+      "evidence": "The save and sign-in controls are disabled during password verification and recover when it finishes."
+    },
+    "empty": {
+      "status": "pass",
+      "evidence": "An empty report disables export. Empty searches clear stale selections."
+    },
+    "error": {
+      "status": "pass",
+      "evidence": "Wrong credentials and invalid member input showed Windows dialogs. A simulated database write failure preserved the old accounts."
+    },
+    "partial": {
+      "status": "pass",
+      "evidence": "A return removed one of two overdue rows and cleared the unused fee label."
+    },
+    "success": {
+      "status": "pass",
+      "evidence": "The real catalogue loaded 110 titles, covers and stock. Borrowing reduced stock, returning restored it."
+    },
+    "permission": {
+      "status": "pass",
+      "evidence": "A Librarian session hid the account menu, collection import and reset. The data checks rejected a Librarian reset."
+    }
+  },
+  "renderedEvidence": [
+    {
+      "viewport": "960x660",
+      "artifact": "MainForm-minimum.png",
+      "observation": "Both overdue titles remain readable beside their cover images and amounts. The dashboard links have room for all four totals."
+    },
+    {
+      "viewport": "1366x768",
+      "artifact": "MainForm-wide.png",
+      "observation": "The reading lamp occupies the right of the banner and both main actions remain on the dark left. The five chart labels and overdue list remain separate."
+    },
+    {
+      "viewport": "1000x640",
+      "artifact": "BorrowReturnForm-minimum.png",
+      "observation": "Both selectors, the due date, the active loan list and the return button are visible. Late days use words and color."
+    },
+    {
+      "viewport": "1000x560",
+      "artifact": "ReportsForm-minimum.png",
+      "observation": "The request for contact details is separate from the default export. The displayed total is 38 TL."
+    },
+    {
+      "viewport": "1000x640",
+      "artifact": "BooksForm-minimum.png",
+      "observation": "Covers and the stock editor fit side by side. The form scrolls to further rows."
+    },
+    {
+      "viewport": "1000x640",
+      "artifact": "MembersForm-minimum.png",
+      "observation": "All four editor actions are visible. The address column can wrap at minimum width."
+    },
+    {
+      "viewport": "786x491",
+      "artifact": "AccountsForm-replace.png",
+      "observation": "The current password is separate from the four pairs of new password fields. Roles line up with usernames."
+    },
+    {
+      "viewport": "710x473",
+      "artifact": "LoginForm.png",
+      "observation": "The bookcase drawing, sign-in label and username box have separate space."
+    },
+    {
+      "viewport": "1136x759",
+      "artifact": "Dashboard.png",
+      "observation": "The 110-title sample dashboard shows five active loans and two overdue loans with individual estimated fees."
+    },
+    {
+      "viewport": "1136x759",
+      "artifact": "MainForm-after-return.png",
+      "observation": "One remaining overdue row shows 14 TL. The obsolete second charge is cleared."
+    }
+  ]
+}
